@@ -1,0 +1,1 @@
+recuerden que pa la expo final el líder expone, luego viene la ronda de preguntas, los otros 2 integrantes (además del líder) tienen que conocer todo el proyecto, se les hará preguntas, si uno no responde una vez, el equipo tiene 10, si el mismo u el otro no responde por segunda vez, el equipo tiene 0
